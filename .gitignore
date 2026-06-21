@@ -1,0 +1,174 @@
+# =============================================================================
+# The Hard Problem Distilled — .gitignore  (Psyche L4)
+# =============================================================================
+
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Distribution / Packaging
+.Python
+build/
+dist/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+MANIFEST
+sdist/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ── Jupyter Notebook ─────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# ── NumPy / pandas cache ─────────────────────────────────────────────────────
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+
+# ── 어려운 문제 분석 산출물 ──────────────────────────────────────────────────
+# 좀비 논변 형식화, 입장 비교표, 간극 근사, 논변 그래프의 직렬화 결과
+argument_maps/         # 논변 의존 그래프(Ch7-01)
+position_tables/       # 입장별 비용-이익 비교(Ch5-05, Ch7-02)
+gap_measures/          # 설명적 간극 정보이론적 근사(Ch7-04)
+concept_analysis/      # 수반·환원·설명·동일성 분석(Ch7-03)
+*.graphml
+
+# ── Experiment outputs ───────────────────────────────────────────────────────
+# 생성된 그림 (각 챕터)
+# Ch1: 쉬운/어려운 문제 경계 도식
+# Ch2: H₂O vs C섬유 설명 거리 · 간극 구조 다이어그램
+# Ch3: 좀비 논변 P1·P2·C 논리 그래프 · 반론 트리
+# Ch4: 동일론·수반·현상개념전략 도식
+# Ch5: 6×4 입장 비용 히트맵 · 범심론 조합 문제
+# Ch6: 낙관론 한계 · NCC 압박 도식
+# Ch7: 논변 관계도 · 예측 비교표 · 간극 측정 곡선
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+*.gif
+*.mp4
+
+# 결과 / 로그
+results/
+outputs/
+logs/
+runs/
+*.log
+*.csv
+*.tsv
+
+# ── 매개변수 sweep ───────────────────────────────────────────────────────────
+# 어휘 공유율 sweep · 입장 가중치 sweep
+sweeps/
+param_studies/
+*.db
+*.sqlite
+*.sqlite3
+
+# ── 대규모 시뮬레이션 cache ──────────────────────────────────────────────────
+sim_cache/
+ensemble_cache/
+batch_results/
+
+# ── IDE / Editor ─────────────────────────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+*~
+\#*\#
+.\#*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.directory
+
+# ── Documentation build ──────────────────────────────────────────────────────
+docs/_build/
+docs/generated/
+site/
+.mkdocs_cache/
+
+# ── LaTeX / 수식 PDF 빌드 ────────────────────────────────────────────────────
+# 일부 문서가 .tex 로 분석·유도 수식 export 하는 경우 대비
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.out
+*.bbl
+*.blg
+*.dvi
+*.lof
+*.lot
+
+# ── Secrets / Credentials ────────────────────────────────────────────────────
+.env.local
+.env.*.local
+secrets.py
+credentials.json
+*.pem
+*.key
+
+# ── Test / lint cache ────────────────────────────────────────────────────────
+.hypothesis/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ── 데이터 (참조 데이터 보존, 원자료는 제외) ─────────────────────────────────
+data/
+datasets/
+raw/
+processed/
+!data/.gitkeep
